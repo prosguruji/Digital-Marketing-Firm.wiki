@@ -1,0 +1,3 @@
+# Pay Per Click
+
+Our services also include Search Engine Advertising or [Pay Per Click](https://www.internetsearchinc.com/ppc-management/), by our paid search advertising experts on Google Adwords, Bing/Yahoo Ads, YouTube, Doubleclick, and a variety of other ad networks. Our search engine marketers are experts who explore methods and individual products to find the best way to promote a particular website in search engines.
